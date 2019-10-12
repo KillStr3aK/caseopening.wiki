@@ -21,6 +21,6 @@
   </tr>
 <tr>
     <td class="tg-yw4l">CaseTrigger.Case_OnStartTouch(int-int-int-int-int)</td>
-    <td class="tg-yw4l">None yet</td>
+    <td class="tg-yw4l">No solution yet</td>
   </tr>
 </table>
