@@ -27,4 +27,8 @@
     <td class="tg-yw4l">fOpenCase.GetGrade(int-int-int-int)</td>
     <td class="tg-yw4l">Probably you have mispelled the item grade in the <b>case_items</b> table. Check your <b>case_grades</b> for the unique grade name and correct it. (Or the grade does not even exist)</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">fOpenCase.ProcessItem.GetGrade(int-int-int-int)</td>
+    <td class="tg-yw4l">The opened item haven't got a valid grade, check your database tables</td>
+  </tr>
 </table>
