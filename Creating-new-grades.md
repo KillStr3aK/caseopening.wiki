@@ -19,8 +19,8 @@ You can use the same grades for e.g. every item, etc.
 * For chat colors, see the picture below. (Yeah, you have to put the colorcode between {} e.g.: {red})
 * For roll color, just type "colorpicker" to google and select any color you want. (**ONLY HEX OR HTML COLOR CODES!!!!**)
 * You can leave the **sound** value on empty if you want. 
+
+* **DONT FORGET TO DOWNLOAD && PRECACHE THE SOUND SOMEHOW, THIS PLUGIN WONT DO IT FOR YOU!**
+
 If its not clear for you, just check the default install values.
-**DONT FORGET TO DOWNLOAD && PRECACHE THE SOUND SOMEHOW, THIS PLUGIN WONT DO IT FOR YOU!**
-
-
 <img src="https://i.imgur.com/YT9nXaU.png"></img>
