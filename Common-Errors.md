@@ -21,6 +21,6 @@
   </tr>
 <tr>
     <td class="tg-yw4l">CaseTrigger.Case_OnStartTouch(int-int-int-int-int)</td>
-    <td class="tg-yw4l">Make sure you dont have any case with "id" = 0</td>
+    <td class="tg-yw4l">Make sure you dont have any case with "id = 0"</td>
   </tr>
 </table>
