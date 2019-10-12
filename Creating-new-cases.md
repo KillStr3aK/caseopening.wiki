@@ -9,7 +9,7 @@
   <tr>
     <td class="tg-yw4l">This will appears in the menus, and in the chat messages.</td>
     <td class="tg-yw4l">Required for the plugin to identify the case somehow.</td>
-    <td class="tg-yw4l">This one will be required for the items, inventory, pickup parts (<b>Dont have the same id for two case, do it like 1-2-3-4-...n</b>)</td>
+    <td class="tg-yw4l">This one will be required for the items, inventory, pickup parts (<b>Dont set the same id for two case, do it like 1-2-3-4-...n</b>)</td>
     <td class="tg-yw4l">Require a key to open? 1 - yes | 0 - no</td>
     <td class="tg-yw4l">Model for the case (models/.../.mdl)</td>
   </tr>
