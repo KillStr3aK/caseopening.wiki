@@ -41,6 +41,6 @@ public void OnPluginStart()
 public void OnTypeOpened(Jatekos jatekos, int value)
 {
 //In this part you can do what you want with the value, e.g.:
-	tVip_GrantVip(jatekos.index, view_as<Jatekos>(0), value); //native void tVip_GrantVip(int client, int admin, int duration, int format = 1);
+	tVip_GrantVip(jatekos.index, view_as<Jatekos>(0), value); //native void tVip_GrantVip(int client, int admin, int duration, int format = 1); requires tvip include.
 }
 ```
