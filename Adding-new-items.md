@@ -18,3 +18,5 @@
     <td class="tg-yw4l">Chance in float, between 0.00000001-1.0</td>
   </tr>
 </table>
+
+If its not clear for you, just check the default install values.
