@@ -19,4 +19,6 @@
   </tr>
 </table>
 
+If you're want to put more store item, firstly edit your items.txt and add "unique_id" for EVERY item you want to use in the case (And hopefully you've got the module for the item) then add the item unique id to the item value
+
 If its not clear for you, just check the default install values.
