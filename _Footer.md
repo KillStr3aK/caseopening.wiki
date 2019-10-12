@@ -1,0 +1,1 @@
+Dont forget: You dont have to use store at all. I just created the core modules for store, you can create any module for yourself.
