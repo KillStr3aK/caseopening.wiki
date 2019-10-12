@@ -1,0 +1,22 @@
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>ERRCODE</b></th>
+    <th class="tg-yw4l"><b>SOLUTION</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">SelectCase.VerifyCaseItems(int-int-int)</td>
+    <td class="tg-yw4l">Atleast one of the case items have got an invalid "type", Check your <b>case_items</b> table and make sure you haven't mispelled anything (Especially _ instead of .)</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">fOpenCase.GetItemFromCase(int-int-int)</td>
+    <td class="tg-yw4l">Check your items "chance" in the <b>case_items</b> table, if you have values like 0.0 edit it to 0.01 or 0.1</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">fOpenCase.ProcessItem(int-int-int-int)</td>
+    <td class="tg-yw4l">Make sure the module is running for that item type</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">fProcessItem(int-int-char)</td>
+    <td class="tg-yw4l">There is no module at all for that type, you forgot to load it, or its not even exist.</td>
+  </tr>
+</table>
