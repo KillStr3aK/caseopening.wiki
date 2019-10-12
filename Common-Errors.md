@@ -23,4 +23,8 @@
     <td class="tg-yw4l">CaseTrigger.Case_OnStartTouch(int-int-int-int-int)</td>
     <td class="tg-yw4l">Make sure you dont have any case with "id = 0" in the <b>case_cases</b> table</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">fOpenCase.GetGrade(int-int-int-int)</td>
+    <td class="tg-yw4l">Probably you have mispelled the item grade in the <b>case_items</b> table. Check your <b>case_grades</b> for the unique grade name and correct it.</td>
+  </tr>
 </table>
