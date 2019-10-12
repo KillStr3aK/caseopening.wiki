@@ -14,5 +14,6 @@
     <td class="tg-yw4l">Model for the case (models/.../.mdl)</td>
   </tr>
 </table>
+If its not clear for you, just check the default install values.
 
 **DONT FORGET TO DOWNLOAD && PRECACHE THE MODEL SOMEHOW, THIS PLUGIN WONT DO IT FOR YOU!**
