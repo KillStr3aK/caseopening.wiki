@@ -31,4 +31,12 @@
     <td class="tg-yw4l">fOpenCase.ProcessItem.GetGrade(int-int-int-int)</td>
     <td class="tg-yw4l">The opened item haven't got a valid grade, check your database tables</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">Case_DropEvent.GetRandomCase(int)</td>
+    <td class="tg-yw4l">You haven't got any case in the database (Or even MySQL connection)</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">Command_Drop.GetRandomCase(int)</td>
+    <td class="tg-yw4l">You haven't got any case in the database (Or even MySQL connection)</td>
+  </tr>
 </table>
