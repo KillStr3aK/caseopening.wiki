@@ -39,4 +39,8 @@
     <td class="tg-yw4l">Command_Drop.GetRandomCase(int)</td>
     <td class="tg-yw4l">You haven't got any case in the database (Or even MySQL connection)</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">Command_Drop.GetRandomCasePlayer(%i)</td>
+    <td class="tg-yw4l">The randomly selected player is no longer connected to the server</td>
+  </tr>
 </table>
