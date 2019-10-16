@@ -19,6 +19,20 @@
   </tr>
 </table>
 
-## If you're want to put more store item, firstly edit your items.txt and add "unique_id" for EVERY item you want to use in the case (And hopefully you've got the module for the item) then add the item unique id to the item value
+Core modules for store: (As value for the "type" column)
+* store.trail
+* store.playerskin
+* store.pet
+* store.paintball
+* store.hats
+* store.aura
+* store.grenadetrail
+* store.grenadeskin
+* store.lasersight
+* store.tracer
+
+If you want to create your own module, take a look there: https://github.com/KillStr3aK/caseopening/wiki/Creating-new-modules
+
+### If you're want to put more store item, firstly edit your items.txt and add "unique_id" for EVERY item you want to use in the case (And hopefully you've got the module for the item) then add the item unique id to the item value
 
 If its not clear for you, just check the default install values.
