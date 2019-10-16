@@ -47,4 +47,8 @@
     <td class="tg-yw4l">Pre_OpenCase.CaseOpenAnimation(int-int-char)</td>
     <td class="tg-yw4l">You've got open animations enabled but one of your cases haven't got model</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">Pre_OpenCase.m_iItems(int)</td>
+    <td class="tg-yw4l">The case haven't got any item</td>
+  </tr>
 </table>
