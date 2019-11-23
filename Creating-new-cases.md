@@ -27,6 +27,7 @@ CSGO stock case model list:
 * models/props/crates/csgo_drop_crate_chroma3.mdl
 * models/props/crates/csgo_drop_crate_clutch.mdl
 * models/props/crates/csgo_drop_crate_community_22.mdl (Prisma)
+* models/props/crates/csgo_drop_crate_community_23.mdl (Shattered Operation Case) <b>NEW</b>
 * models/props/crates/csgo_drop_crate_community_24.mdl (CS20) <b>NEW</b>
 * models/props/crates/csgo_drop_crate_dangerzone.mdl
 * models/props/crates/csgo_drop_crate_gamma.mdl
