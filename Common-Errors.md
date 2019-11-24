@@ -51,4 +51,8 @@
     <td class="tg-yw4l">Pre_OpenCase.m_iItems(int)</td>
     <td class="tg-yw4l">The case haven't got any item</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">Module.WeaponSkin.OnSkinOpened(char-int-float-int)</td>
+    <td class="tg-yw4l">The opened item have got an invalid parameter in the value</td>
+  </tr>
 </table>
