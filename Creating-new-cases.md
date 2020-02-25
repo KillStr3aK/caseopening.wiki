@@ -44,6 +44,7 @@ CSGO stock case model list:
 * models/props/crates/csgo_drop_crate_vanguard.mdl
 * models/props/crates/csgo_drop_crate_wildfire.mdl
 * models/props/crates/csgo_drop_crate_winteroffensive.mdl
+* models/props/crates/patch_envelope.mdl <b>NEW</b>
 * models/props/crates/weapon_crate_a.mdl -- <b>Dont use this one with case_open_animation 1</b>
 
 If its not clear for you, just check the default install values.
